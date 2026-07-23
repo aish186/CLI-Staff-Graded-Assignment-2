@@ -1,0 +1,18 @@
+Observation:
+
+The mkdir command created a folder.
+
+cd moved into the folder.
+
+touch created the source file. 
+
+The nano editor was used to write the C program. 
+
+The gcc command compiled the program into an executable file. 
+
+fork() system call created a child process.
+sleep() simulated an unresponsive child process.
+kill() sent the SIGTERM signal to terminate it.
+wait() prevented the creation of zombie processes. 
+
+The executable demonstrated process creation, monitoring, and safe termination.

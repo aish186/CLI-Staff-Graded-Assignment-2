@@ -1,0 +1,19 @@
+Observation:
+
+The mkdir command created a folder.
+
+cd moved into the folder.
+
+touch created the source file.
+ 
+The nano editor was used to write the C program.
+
+gcc compiled it into an executable file. 
+
+The open() system call created and opened the employee file, 
+write() stored employee records, 
+lseek() moved the file pointer to update a specific record and access data from different locations, 
+read() retrieved the file contents,
+close() closed the file after completion. 
+
+The program successfully created, updated, and displayed employee records using Linux system calls.

@@ -1,0 +1,17 @@
+Question 1 – Duplicate Submission Detection, Backup, and Reporting
+
+mkdir submissions backup logs — Created a directory structure separating raw submissions, backed-up unique files, and log/report output, to keep the workspace organized as it would be on a real server.
+
+md5sum submissions/* > logs/checksums.txt — Generated an MD5 hash for every submission file. Identical content produces identical hashes, so this gives a reliable way to detect duplicates regardless of filename. 
+
+The > operator redirected the output into a file for further processing instead of just displaying it.
+
+awk '{print $1}' logs/checksums.txt | sort | uniq -d > logs/dup_hashes.txt — Extracted just the hash column and used sort | uniq -d to isolate hashes that appear more than once, i.e., the duplicate groups.
+
+awk '!seen[$1]++ {print $2}' logs/checksums.txt > logs/unique_files.txt — Used an associative array in awk to keep only the first file seen for each unique hash, producing a list of one representative file per content-group (effectively "unique submissions").
+
+xargs -a logs/unique_files.txt cp -t backup/ 2> logs/errors.txt — Read the unique file list and copied each into backup/. The 2> redirect sent only error messages (stderr) to a separate log, keeping normal output clean and satisfying the requirement to store errors separately.
+
+{ echo ...; } > logs/report.txt — Grouped multiple echo statements and redirected them together into report.txt, producing a single summary report of total/duplicate/backed-up counts.
+
+Observation: Out of 5 submissions, 2 were detected as duplicates (identical content under different filenames) and 3 unique files were successfully backed up, with no errors logged.

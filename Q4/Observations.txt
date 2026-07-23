@@ -1,0 +1,13 @@
+In this experiment, the touch system.log command was used to create an empty log file.
+
+The tail -f system.log command monitored the log file continuously and displayed new entries in real time. 
+
+The pipe operator (|) passed the output of tail directly to the grep "ERROR" command, which filtered only the log messages containing the word ERROR. 
+
+The >> error_report.txt operator appended the filtered ERROR messages to the error_report.txt file without overwriting existing data. 
+
+The 2>/dev/null command redirected unnecessary error messages to /dev/null, keeping the terminal output clean. 
+
+The echo commands were used to add sample log entries to system.log for testing. 
+
+The cat error_report.txt command displayed the stored ERROR messages, confirming that the pipeline worked correctly by extracting only the required log entries.

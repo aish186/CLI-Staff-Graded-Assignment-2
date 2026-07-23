@@ -1,0 +1,15 @@
+Observation:
+
+The mkdir command was used to create a folder for storing the files.
+
+The cd command was used to move into that folder. 
+
+The touch command created an empty configuration file named config.txt. 
+
+The vi command opened the file for editing.
+
+:wq saved the changes and exited the editor. 
+
+The vi -r config.txt command is used to recover a file if the system crashes and a swap file is available.
+
+The cat config.txt command displayed the contents of the file to verify that the data was saved successfully.

@@ -1,0 +1,5 @@
+a370c61b712fd531c59274049744132d  submissions/alice_hw1.py
+a370c61b712fd531c59274049744132d  submissions/bob_hw1.py
+30fb93b8f945a2210740eb3cb6a31e5f  submissions/carol_hw1.py
+a370c61b712fd531c59274049744132d  submissions/dave_hw1.py
+4e18616c21600c0a5735a972786f3cb0  submissions/erin_hw1.py
